@@ -1,6 +1,6 @@
 # 🌿 AgroScan AI - Plant & Crop Disease Detection & SQL Management System
 
-An enterprise-ready agricultural intelligence system combining **Deep Learning (Python + MobileNetV2)** with a **Relational SQL Database (SQLite)** and an interactive **Streamlit Dashboard**.
+An enterprise-ready agricultural intelligence system combining **Deep Learning (Python )** with a **Relational SQL Database (SQLite)** and an interactive **Streamlit Dashboard**.
 
 ---
 
